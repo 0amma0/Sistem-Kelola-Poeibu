@@ -1,0 +1,23 @@
+/**
+ * Tema warna utama PUIBU — biru profesional / edukasi
+ * File ini berisi variabel CSS; file lain mengimpor lewat layout.css
+ */
+:root {
+  --puibu-blue-900: #0c2461;
+  --puibu-blue-800: #1e3799;
+  --puibu-blue-700: #273c75;
+  --puibu-blue-600: #40739e;
+  --puibu-blue-500: #487eb0;
+  --puibu-blue-100: #dff9fb;
+  --puibu-blue-50: #f0f8ff;
+  --puibu-accent: #0097e6;
+  --puibu-success: #27ae60;
+  --puibu-danger: #c0392b;
+  --puibu-warning: #f39c12;
+  --puibu-text: #2f3542;
+  --puibu-muted: #747d8c;
+  --puibu-border: #dcdde1;
+  --puibu-radius: 10px;
+  --puibu-shadow: 0 2px 12px rgba(12, 36, 97, 0.08);
+  --puibu-font: "Segoe UI", system-ui, -apple-system, sans-serif;
+}

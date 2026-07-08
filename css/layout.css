@@ -1,0 +1,261 @@
+@import url("theme.css");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--puibu-font);
+  color: var(--puibu-text);
+  background: linear-gradient(160deg, var(--puibu-blue-50) 0%, #fff 40%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: var(--puibu-blue-800);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.site-header {
+  background: linear-gradient(90deg, var(--puibu-blue-900), var(--puibu-blue-700));
+  color: #fff;
+  padding: 0.75rem 1.25rem;
+  box-shadow: var(--puibu-shadow);
+}
+
+.site-header__inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.site-brand {
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: 0.02em;
+}
+
+.site-brand small {
+  display: block;
+  font-weight: 400;
+  opacity: 0.85;
+  font-size: 0.75rem;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  align-items: center;
+}
+
+.nav a {
+  color: #fff;
+  opacity: 0.92;
+  font-size: 0.9rem;
+}
+
+.nav a:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.nav .nav__user {
+  opacity: 0.75;
+  font-size: 0.8rem;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 2.5rem;
+}
+
+.page-title {
+  margin: 0 0 1rem;
+  font-size: 1.35rem;
+  color: var(--puibu-blue-900);
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--puibu-border);
+  border-radius: var(--puibu-radius);
+  padding: 1.25rem;
+  box-shadow: var(--puibu-shadow);
+  margin-bottom: 1.25rem;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+table.data-table th,
+table.data-table td {
+  border-bottom: 1px solid var(--puibu-border);
+  padding: 0.55rem 0.65rem;
+  text-align: left;
+}
+
+table.data-table th {
+  background: var(--puibu-blue-50);
+  color: var(--puibu-blue-900);
+  font-weight: 600;
+}
+
+table.data-table tr:hover td {
+  background: #fafbff;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.45rem 0.9rem;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.9rem;
+  cursor: pointer;
+  font-family: inherit;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: var(--puibu-accent);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  filter: brightness(1.05);
+}
+
+.btn-secondary {
+  background: var(--puibu-blue-600);
+  color: #fff;
+}
+
+.btn-danger {
+  background: var(--puibu-danger);
+  color: #fff;
+}
+
+.btn-outline {
+  background: #fff;
+  color: var(--puibu-blue-800);
+  border: 1px solid var(--puibu-blue-600);
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+  font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  max-width: 400px;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--puibu-border);
+  border-radius: 6px;
+  font-family: inherit;
+}
+
+.alert {
+  padding: 0.75rem 1rem;
+  border-radius: var(--puibu-radius);
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.alert-error {
+  background: #ffeaa7;
+  border: 1px solid var(--puibu-warning);
+  color: #2d3436;
+}
+
+.alert-success {
+  background: #d5f5e3;
+  border: 1px solid var(--puibu-success);
+  color: #1e8449;
+}
+
+.site-footer {
+  margin-top: auto;
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--puibu-muted);
+  border-top: 1px solid var(--puibu-border);
+  background: #fff;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.badge-bendahara {
+  background: var(--puibu-blue-100);
+  color: var(--puibu-blue-900);
+}
+
+.badge-wali {
+  background: #e8f8f5;
+  color: #1e8449;
+}
+
+.badge-siswa {
+  background: #fdebd0;
+  color: #9a7b0a;
+}
+
+.actions-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+@media print {
+  .site-header,
+  .site-footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+  }
+  main {
+    max-width: none;
+    padding: 0;
+  }
+}
